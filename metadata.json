@@ -1,0 +1,5 @@
+{
+  "name": "Transistor Loss Calculator",
+  "description": "An intelligent calculator that analyzes transistor datasheets using Gemini to determine power losses under specified operating conditions. Upload a datasheet, input your conditions, and get a detailed breakdown of conduction and switching losses.",
+  "requestFramePermissions": []
+}
